@@ -3,7 +3,7 @@
 把 Cloudflare WARP 变成一条能直接粘进 **Mihomo / Clash Meta** 的订阅链接。
 
 ![登录页面](./img/1.png)
-![后台页面](./img/2.png)
+![后台页面](./img/2.png)nn
 
 ---
 
